@@ -1,0 +1,41 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "🏠 Run Complete Project",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/run_project.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        },
+        {
+            "name": "📊 Run Full Featured Model",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/model.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        },
+        {
+            "name": "🧪 Run Test Model",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/test_model.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        },
+        {
+            "name": "📋 Run Demo Output",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/demo_output.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "justMyCode": true
+        }
+    ]
+}
